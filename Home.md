@@ -2,4 +2,5 @@
 
 Document list:
 * [[Project Vision and Scope]]
+* [[User Stories]]
 * [[Project Plan]]
