@@ -7,7 +7,6 @@
 5. The user can leave joined activity.
 7. Joining activity restricted to users with OAuth Login.
 8. Users get a penalty if they don't show up on an activity (Only if activity organizers flagged them).
-9. The app is easy to install.
 
 ## Non-functional Requirements
  
