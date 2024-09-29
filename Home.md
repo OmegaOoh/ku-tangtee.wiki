@@ -5,3 +5,4 @@ Document list:
 * [[User Stories]]
 * [[Project Plan]]
 * [[Requirements]]
+* [[Domain Diagram]]
