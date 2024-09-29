@@ -13,3 +13,4 @@
 1. Portable. Can run on MacOS, Window and Linux.
 2. Using next.js.
 3. Using Javascript to write.
+4. Using Python.
