@@ -1,4 +1,4 @@
-# Requirements
+# Functional Requirements
 
 1. Graphic interface for visitors to find the activity.
 2. Interface for users to chat with other activity participants.
