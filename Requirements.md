@@ -11,5 +11,5 @@
 ## Non-functional Requirements
  
 1. Portable. Can run on MacOS, Window and Linux.
-2. Use next.js as front-end framework.
+2. Use vue.js as front-end framework.
 3. Use Django as back-end framework.
