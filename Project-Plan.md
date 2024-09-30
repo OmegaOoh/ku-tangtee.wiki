@@ -2,7 +2,7 @@
 
 Author: Teerapat Trepopsakulsin
 
-Revised: 28 Sep 2024
+Revised: 30 Sep 2024
 
 
 
@@ -13,7 +13,7 @@ the requirements as specified in [[Requirements]]. The application will be runna
 
 ## Development Process
 
-The development will use an iterative process. The number and length of iterations are to be added.
+The development will use an iterative process. Each iteration has a length of one week starting on Monday and ending on Sunday.
 
 ## Project Documents
 
@@ -24,6 +24,8 @@ Project documents include:
 * [[User Stories]]
 * [[Project Plan]]
 * [[Requirements]]
+* [[Domain Diagram]]
+* [[Mockup UI]]
 * To be added
 
 Tasks and other work for each iteration are recorded in a Github Project attached to the repository. The Github Project contains a Task Board for each iteration. 
@@ -44,6 +46,7 @@ The length of iterations is to be added.
 - *Github Flow* is used to manage code. 
   - The detail is to be added.
 - Defects and other issues are recorded in a Github *Issue Tracker*.
+- Weekly meeting every Monday and Wednesday.
 
 ## Technology and Tools
 
