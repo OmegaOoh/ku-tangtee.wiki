@@ -1,6 +1,6 @@
 ## Javascript
 
-1. Naming conventions
+### 1. Naming conventions
    * Using all **UPPERCASE** in descriptive word for **Constant**.
    * Using Pascal case in **Class** name declaration.
    * Using Camel case in **Variable** and **Function** declaration.
@@ -24,7 +24,7 @@ const MAXIMUM_LENGTH = 1000000;
 const MINIMUM_LENGTH = 0;
 ```
 
-2. Object and Arrays formatting
+### 2. Object and Arrays formatting
 
 For Objects you should follow this example.
 
@@ -41,7 +41,7 @@ For Arrays you should follow this example.
  const numbers = [1, 2, 3]; 
 ```
 
-3. If / else statements formatting
+### 3. If / else statements formatting
 
 Single if / else
 
@@ -69,7 +69,7 @@ if (condition1) {
 
 Avoid many nested if conditions because it will lead to deep indentation and it will be hard to read.
 
-4. Using JSDoc to write description
+### 4. Using JSDoc to write description
 
 ``` javascript
 /**
@@ -83,7 +83,7 @@ function add(a, b) {
 }
 ```
 
-5. String Quoting
+### 5. String Quoting
 
 We prefer to use single quotes than double quotes.
 
