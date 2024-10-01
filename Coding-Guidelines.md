@@ -92,7 +92,7 @@ We prefer to use single quotes than double quotes.
 ``` javascript
 const greeting = 'Hello, World!'; // Correct: Single quotes
 const message = 'It\'s a great day!'; // Correct: Escaped single quote
-const htmlString = '<div>Hello!</div>'; // Correct: Double quotes for HTML
+const htmlString = '<div>Hello!</div>'; // Correct: Single quotes used
 ```
 
 * Incorrect Usage.
@@ -100,7 +100,7 @@ const htmlString = '<div>Hello!</div>'; // Correct: Double quotes for HTML
 ``` javascript
 const wrongGreeting = "Hello, World!"; // Incorrect: Prefer single quotes
 const wrongMessage = "It's a great day!"; // Incorrect: Prefer single quotes or escape
-const wrongHtmlString = '<div>Hello!</div>'; // Incorrect: Double quotes for HTML not necessary
+const wrongHtmlString = "<div>Hello!</div>"; // Incorrect: Double quotes for HTML not necessary
 ```
 
 ### 6. Run JSHint
