@@ -2,4 +2,3 @@
 
 ## Initial domain diagram
 TBA
-\
