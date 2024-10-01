@@ -15,22 +15,6 @@ the requirements as specified in [[Requirements]]. The application will be writt
 
 The development will use an iterative and incremental process. Each iteration has a length of one week starting on Monday and ending on Sunday.
 
-## Project Documents
-
-Project documents and technical documents are stored in the project wiki on Github.
-
-Project documents include:
-* [[Project Vision and Scope]]
-* [[User Stories]]
-* [[Project Plan]]
-* [[Requirements]]
-* [[Domain Diagram]]
-* [[Mockup UI]]
-* To be added
-
-Tasks and other work for each iteration are recorded in a Github Project attached to the repository. The Github Project contains a Task Board for each iteration. 
-
-Github issue tracker is used to record defects and other issues. 
 
 ## Workflow
 
