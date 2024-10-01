@@ -2,14 +2,14 @@
 
 Author: Teerapat Trepopsakulsin
 
-Revised: 30 Sep 2024
+Revised: 1 Oct 2024
 
 
 
 ## Statement of Work
 
 The project will produce a web application for gathering people for events or activities that satisfy 
-the requirements as specified in [[Requirements]]. The application will be runnable on Windows, Linux, or MacOS hosts containing the required software. Web Development Framework and Programming languages are to be added.
+the requirements as specified in [[Requirements]]. The application will be written in Python and JavaScript, using Django and Vue.js frameworks, and runnable on Windows, Linux, or MacOS hosts containing the required software.
 
 ## Development Process
 
@@ -34,8 +34,6 @@ Github issue tracker is used to record defects and other issues.
 
 ## Workflow
 
-The length of iterations is to be added.
-
 - At the start of each iteration, the Vision, Project Plan, and Requirements are reviewed and updated. 
 - A goal for the iteration and at least 1 milestone are defined and written in the Iteration Plan.
 - Major work for the iteration is defined and recorded in the Iteration Plan.
@@ -46,14 +44,16 @@ The length of iterations is to be added.
 - *Github Flow* is used to manage code. 
   - The detail is to be added.
 - Defects and other issues are recorded in a Github *Issue Tracker*.
-- Weekly meeting every Monday and Wednesday.
+- Weekly meeting every Monday and Wednesday afternoon.
 
 ## Technology and Tools
 
-- Web Development Framework and Programming languages are to be added.
-- Github Wiki for project documents.
+- The application is written in Python using the Django web framework.
+- The application uses Vue.js as a front-end framework.
+- The application uses MySQL as the database.
+- Github Wiki for project documents (Information hub).
 - Github Project for backlog, task planning, and iteration task boards.
-- IDEs are to be added.
+- PyCharm and Visual Studio Code IDE for coding and running tests.
 - Discord for communication between developers.
 
 
@@ -63,8 +63,15 @@ The length of iterations is to be added.
 |:---------:|-------------------------|
 |     1     | To be added. |
 
-### Milestones
+## Milestones
 
 | Iteration | Milestone |
 |:---------:|-----------|
 |     1     | To be added. |
+
+## Code quality maintenance
+- Strictly following guidelines as stated in [[Coding Guidelines]].
+- Maintain code coverage above 80%.
+- All exceptions should be caught and correctly handled.
+- Code is well-documented.
+- 
