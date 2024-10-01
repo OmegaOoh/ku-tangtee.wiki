@@ -1,13 +1,37 @@
 ## Javascript
 
-1. Object and Arrays formatting
+1. Naming conventions
+   * Using all **UPPERCASE** in descriptive word for **Constant**.
+   * Using Pascal case in **Class** name declaration.
+   * Using Camel case in **Variable** and **Function** declaration.
+
+``` javascript
+// camelCase for Variable and Function
+let myVariable = 10;
+function calculateSquareArea(length){
+    return length * length;
+}
+
+// PascalCase for Class name
+class MyClass{
+    constructor(name){
+        this.name = name;
+    }
+}
+
+// UPPERCASE for Constant
+const MAXIMUM_LENGTH = 1000000;
+const MINIMUM_LENGTH = 0;
+```
+
+2. Object and Arrays formatting
 
 For Objects you should follow this example.
 
 ``` javascript
 const car = {
-    brand : "Honda",
-    license : "BK2590"
+    brand : 'Honda',
+    license : 'BK2590'
 }; 
 ```
 
@@ -17,7 +41,7 @@ For Arrays you should follow this example.
  const numbers = [1, 2, 3]; 
 ```
 
-2. If / else statements formatting
+3. If / else statements formatting
 
 Single if / else
 
@@ -45,7 +69,7 @@ if (condition1) {
 
 Avoid many nested if conditions because it will lead to deep indentation and it will be hard to read.
 
-3. Using JSDoc to write description
+4. Using JSDoc to write description
 
 ``` javascript
 /**
@@ -57,6 +81,26 @@ Avoid many nested if conditions because it will lead to deep indentation and it 
 function add(a, b) {
     return a + b;
 }
+```
+
+5. String Quoting
+
+We prefer to use single quotes than double quotes.
+
+* Correct Usage.
+
+``` javascript
+const greeting = 'Hello, World!'; // Correct: Single quotes
+const message = 'It\'s a great day!'; // Correct: Escaped single quote
+const htmlString = '<div>Hello!</div>'; // Correct: Double quotes for HTML
+```
+
+* Incorrect Usage.
+
+``` javascript
+const wrongGreeting = "Hello, World!"; // Incorrect: Prefer single quotes
+const wrongMessage = "It's a great day!"; // Incorrect: Prefer single quotes or escape
+const wrongHtmlString = '<div>Hello!</div>'; // Incorrect: Double quotes for HTML not necessary
 ```
 
 ## Python
