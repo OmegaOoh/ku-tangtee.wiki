@@ -7,3 +7,4 @@ Document list:
 * [[Requirements]]
 * [[Domain Diagram]]
 * [[Mockup UI]]
+* [[Coding Guidelines]]
