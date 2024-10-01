@@ -27,7 +27,7 @@ The development will use an iterative and incremental process. Each iteration ha
 - A Github *Task Board* for this iteration is created to track work in this iteration.
 - *Github Flow* is used to manage code.
 - Defects and other issues are recorded in a Github *Issue Tracker*.
-- Weekly meeting every Monday and Wednesday afternoon.
+- Weekly meeting every Monday and Wednesday afternoon via Discord group chat or actual meetup.
 
 ## Technology and Tools
 
@@ -66,4 +66,6 @@ The development will use an iterative and incremental process. Each iteration ha
 - Code is well-documented.
 
 ## Risk management
-
+- Unsatisfactory features: Reach out to potential stakeholders or users frequently to ensure that the features remain within scope.
+- Code quality risk: Follow code quality maintenance.
+- Data loss: Implement a backup database.
