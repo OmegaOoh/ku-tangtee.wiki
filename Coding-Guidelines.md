@@ -100,7 +100,7 @@ const htmlString = '<div>Hello!</div>'; // Correct: Single quotes used
 ``` javascript
 const wrongGreeting = "Hello, World!"; // Incorrect: Prefer single quotes
 const wrongMessage = "It's a great day!"; // Incorrect: Prefer single quotes or escape
-const wrongHtmlString = "<div>Hello!</div>"; // Incorrect: Double quotes for HTML not necessary
+const wrongHtmlString = "<div>Hello!</div>"; // Incorrect: Prefer single quotes
 ```
 
 ### 6. Run JSHint
