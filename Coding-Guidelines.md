@@ -4,7 +4,7 @@
 
 For Objects you should follow this example.
 
-``` 
+``` javascript
 const car = {
     brand : "Honda",
     license : "BK2590"
@@ -13,7 +13,7 @@ const car = {
 
 For Arrays you should follow this example.
 
-```
+``` javascript
  const numbers = [1, 2, 3]; 
 ```
 
@@ -21,7 +21,7 @@ For Arrays you should follow this example.
 
 Single if / else
 
-```
+``` javascript
 if (condition) {
     // Code to execute if condition is true
 } else {
@@ -31,7 +31,7 @@ if (condition) {
 
 Nested if / else
 
-```
+``` javascript
 if (condition1) {
     if (condition2) {
         // Code to execute if both if conditions are true
@@ -47,7 +47,7 @@ Avoid many nested if conditions because it will lead to deep indentation and it 
 
 3. Using JSDoc to write description
 
-```
+``` javascript
 /**
  * Calculates the sum of two numbers.
  * @param {number} a The first number.
