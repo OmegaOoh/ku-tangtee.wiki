@@ -13,7 +13,7 @@ the requirements as specified in [[Requirements]]. The application will be writt
 
 ## Development Process
 
-The development will use an iterative process. Each iteration has a length of one week starting on Monday and ending on Sunday.
+The development will use an iterative and incremental process. Each iteration has a length of one week starting on Monday and ending on Sunday.
 
 ## Project Documents
 
@@ -41,8 +41,7 @@ Github issue tracker is used to record defects and other issues.
 - The Iteration Plan, including the goal, milestone(s), and major work, is added to the wiki.
 - Tasks are defined and written in the Project Backlog on Github.
 - A Github *Task Board* for this iteration is created to track work in this iteration.
-- *Github Flow* is used to manage code. 
-  - The detail is to be added.
+- *Github Flow* is used to manage code.
 - Defects and other issues are recorded in a Github *Issue Tracker*.
 - Weekly meeting every Monday and Wednesday afternoon.
 
@@ -61,17 +60,24 @@ Github issue tracker is used to record defects and other issues.
 
 |   Week    | Major Work and Features |
 |:---------:|-------------------------|
-|     1     | To be added. |
+|     1     | Finish Project Inception. |
+|           | Initialize Django project. |
+|           | Create UI mockup. |
+|           | Identify coding guidelines. |
+|           | Implement chat feature. |
+|           | Implement activity hosting. |
+
 
 ## Milestones
 
 | Iteration | Milestone |
 |:---------:|-----------|
-|     1     | To be added. |
+|     1     | Activities can be created and shown with the number of joined users. |
+|           | The chat feature should work without an authentication system. |
 
 ## Code quality maintenance
 - Strictly following guidelines as stated in [[Coding Guidelines]].
 - Maintain code coverage above 80%.
 - All exceptions should be caught and correctly handled.
 - Code is well-documented.
-- 
+
