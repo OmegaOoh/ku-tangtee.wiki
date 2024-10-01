@@ -37,7 +37,7 @@ The development will use an iterative and incremental process. Each iteration ha
 - Github Wiki for project documents (Information hub).
 - Github Project for backlog, task planning, and iteration task boards.
 - PyCharm and Visual Studio Code IDE for coding and running tests.
-- Discord for communication between developers.
+- Discord group chat for communication between developers.
 
 
 ## Timeline
@@ -64,4 +64,6 @@ The development will use an iterative and incremental process. Each iteration ha
 - Maintain code coverage above 80%.
 - All exceptions should be caught and correctly handled.
 - Code is well-documented.
+
+## Risk management
 
