@@ -103,6 +103,10 @@ const wrongMessage = "It's a great day!"; // Incorrect: Prefer single quotes or 
 const wrongHtmlString = '<div>Hello!</div>'; // Incorrect: Double quotes for HTML not necessary
 ```
 
+### 6. Run JSHint
+
+* Run JSHint by using configuration file ```.jshintrc```
+
 ## Python
 
 - Follow PEP8 convention
