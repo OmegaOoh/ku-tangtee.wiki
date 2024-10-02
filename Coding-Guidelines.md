@@ -182,6 +182,17 @@ def calculate_rectangle_area( length : float, width : float )-->float:
 
 * Run coverage with configuration file ```.coveragerc```
 
+### 8. Import only modules not stuffs inside except shortcuts
+
+``` python
+import math # Import only module
+
+e = math.e # We import only math module not item inside module so that we can track the problem easily.
+print(e)
+
+from django.views import generic # In this case is an exception so we import the item inside the module.
+```
+
 ## Github rules
 
 * No direct commit to main.
