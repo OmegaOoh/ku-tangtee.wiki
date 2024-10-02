@@ -48,7 +48,6 @@ The development will use an iterative and incremental process. Each iteration ha
 |           | Initialize Django project. |
 |           | Create UI mockup. |
 |           | Identify coding guidelines. |
-|           | Implement chat feature. |
 |           | Implement activity hosting. |
 
 
@@ -57,7 +56,7 @@ The development will use an iterative and incremental process. Each iteration ha
 | Iteration | Milestone |
 |:---------:|-----------|
 |     1     | Activities can be created and shown with the number of joined users. |
-|           | The chat feature should work without an authentication system. |
+|           | Project inception is completed.                                      |
 
 ## Code quality maintenance
 - Strictly following guidelines as stated in [[Coding Guidelines]].
