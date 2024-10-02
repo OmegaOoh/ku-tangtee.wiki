@@ -8,7 +8,8 @@
 ## Feature
 1. Display a list of activities.
 2. Visitors can select activities and join.
-3. Join count increases when user is joined
+3. The join count increases when the user is joined.
+4. Activities have the date that it take place.
 ## Acceptance Criteria
 * Runnable activities list app.
 * Each activity can be joined by the user
