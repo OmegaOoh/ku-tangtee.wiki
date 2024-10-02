@@ -160,10 +160,14 @@ def calculate_rectangle_area( length : float, width : float )-->float:
 
     :param name: length of your rectangle area
     :param width: width of your rectangle area
+    :raises TypeError: can not computer non numeric rectangle width or length
     :return: area of the rectangle
     """
     # The block between function name and this line is sphinx style docstring
-    return length * width
+    try:
+        return length * width
+    except TypeError:
+        raise TypeError("Non numeric rectangle length or width received")
 ```
 
 ### 5. Use mypy to check your type hints
