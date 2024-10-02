@@ -2,7 +2,7 @@
 
 Author: Teerapat Trepopsakulsin
 
-Revised: 1 Oct 2024
+Revised: 2 Oct 2024
 
 
 
@@ -44,11 +44,20 @@ The development will use an iterative and incremental process. Each iteration ha
 
 |   Week    | Major Work and Features |
 |:---------:|-------------------------|
-|     1     | Finish Project Inception. |
+|     1     | Write Project Inception. |
 |           | Initialize Django project. |
 |           | Create UI mockup. |
 |           | Identify coding guidelines. |
 |           | Implement activity hosting. |
+|     2     | Create a model according to the domain model. |
+|           | Create an interface for visitors to find the activity. |
+|     3     | Create an interface for users to chat with other activity participants. |
+|           | Implement the real-time chat system. |
+|     4     | Implement the authentication system (OAuth Login). |
+|     5     | Implement the penalty system. |
+|     6     | Ensure the application is runnable on different operating systems.|
+|           | Create and test installation instructions.|
+|           | Review, document, and cleanup all code.|
 
 
 ## Milestones
@@ -56,7 +65,16 @@ The development will use an iterative and incremental process. Each iteration ha
 | Iteration | Milestone |
 |:---------:|-----------|
 |     1     | Activities can be created and shown with the number of joined users. |
-|           | Project inception is completed.                                      |
+|           | Project Inception is complete. |
+|     2     | Activities should show its own specific time and location. |
+|           | The visitors should be able to find, join, and leave activity. |
+|     3     | The application has a chat interface. |
+|     4     | Users should be able to log in. |
+|           | Users are required to authenticate in order to create or join activities. |
+|     5     | Users should get a penalty if they don't show up on an activity. |
+|           | Users can chat with each other. |
+|     6     | The application runs on platforms meeting the software requirements. |
+
 
 ## Code quality maintenance
 - Strictly following guidelines as stated in [[Coding Guidelines]].
@@ -65,6 +83,6 @@ The development will use an iterative and incremental process. Each iteration ha
 - Code is well-documented.
 
 ## Risk management
-- Unsatisfactory features: Reach out to potential stakeholders or users frequently to ensure that the features remain within scope.
+- Unsatisfactory features: During meetings, review and discuss requirements and specifications, and reach out to potential stakeholders or users frequently to ensure that the features remain within scope.
 - Code quality risk: Follow code quality maintenance.
 - Data loss: Implement a backup database.
