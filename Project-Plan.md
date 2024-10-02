@@ -49,8 +49,7 @@ The development will use an iterative and incremental process. Each iteration ha
 |           | Create UI mockup. |
 |           | Identify coding guidelines. |
 |           | Implement activity hosting. |
-|     2     | Create a model according to the domain model. |
-|           | Create an interface for visitors to find the activity. |
+|     2     | Create an interface for visitors to find the activity. |
 |     3     | Create an interface for users to chat with other activity participants. |
 |           | Implement the real-time chat system. |
 |     4     | Implement the authentication system (OAuth Login). |
