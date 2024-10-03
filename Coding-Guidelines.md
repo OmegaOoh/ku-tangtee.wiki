@@ -105,6 +105,8 @@ const wrongHtmlString = "<div>Hello!</div>"; // Incorrect: Prefer single quotes
 
 ### 6. Run JSHint
 
+[![Lint JavaScript with JSHint](https://github.com/OmegaOoh/ku-tangtee/actions/workflows/jshint.yml/badge.svg)](https://github.com/OmegaOoh/ku-tangtee/actions/workflows/jshint.yml)
+
 * Run JSHint by using configuration file ```.jshintrc```
 
 ## Python
@@ -131,6 +133,8 @@ THOUSAND_BANKNOTE : int = 1000 # Prefer UPPERCASE for constants
 ```
 
 ### 2. Run Flake8 with Flake8-docstrings
+
+[![Lint with flake8](https://github.com/OmegaOoh/ku-tangtee/actions/workflows/flake8.yml/badge.svg)](https://github.com/OmegaOoh/ku-tangtee/actions/workflows/flake8.yml)
 
 * We will have the github workflow about this to maintain the code quality.
 * Run flake8 with setup configuration in ```.flake8```
@@ -172,13 +176,17 @@ def calculate_rectangle_area( length : float, width : float )-->float:
 
 ### 5. Use mypy to check your type hints
 
+[![Type check with mypy](https://github.com/OmegaOoh/ku-tangtee/actions/workflows/mypy.yml/badge.svg)](https://github.com/OmegaOoh/ku-tangtee/actions/workflows/mypy.yml)
+
 * Run mypy with configuration file ```mypy.ini```
 
-### 6. Run the tests using either pytest or unittest
+### 6. Run the tests using either pytest or unittest (Included into coverage)
 
 * We will have the github workflow about this.
 
-### 7. Check the coverage of tests
+### 7. Check the coverage of tests 
+
+[![codecov](https://codecov.io/gh/OmegaOoh/ku-tangtee/graph/badge.svg?token=3JS2AG5IFC)](https://codecov.io/gh/OmegaOoh/ku-tangtee)
 
 * Run coverage with configuration file ```.coveragerc```
 
