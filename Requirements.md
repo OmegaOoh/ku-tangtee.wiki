@@ -5,6 +5,7 @@
 3. Activity can be created by any user.
 4. Each activity can have its own specific time and location.
 5. The user can join and leave any activity.
+6. The user can select the categories and search for specific activities.
 7. Joining activity restricted to users with OAuth Login.
 8. Users get a penalty if they don't show up on an activity (Only if activity organizers flagged them).
 
