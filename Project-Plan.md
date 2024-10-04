@@ -2,7 +2,7 @@
 
 Author: Teerapat Trepopsakulsin
 
-Revised: 2 Oct 2024
+Revised: 4 Oct 2024
 
 
 
@@ -68,6 +68,7 @@ The development will use an iterative and incremental process. Each iteration ha
 |     2     | Activities should show its own specific time and location. |
 |           | The visitors should be able to find, join, and leave activity. |
 |     3     | The application has a chat interface. |
+|           | The chat feature should work without an authentication system. |
 |     4     | Users should be able to log in. |
 |           | Users are required to authenticate in order to create or join activities. |
 |     5     | Users should get a penalty if they don't show up on an activity. |
