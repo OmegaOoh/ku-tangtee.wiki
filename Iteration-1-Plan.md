@@ -4,7 +4,7 @@
 * A usable activities list with a count of joined persons.
 ## Milestone
 1. Activities can be created and shown with the number of joined users.
-2. The chat feature should work without an authentication system.
+2. Project Inception is complete.
 ## Feature
 1. Display a list of activities.
 2. Visitors can select activities and join.
