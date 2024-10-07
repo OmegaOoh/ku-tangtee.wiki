@@ -13,6 +13,5 @@
 ## Acceptance Criteria
 * Runnable activities list app.
 * Each activity can be joined by the user
-* User can create activities
 
 ### [[Iteration 1 Retrospective]]
