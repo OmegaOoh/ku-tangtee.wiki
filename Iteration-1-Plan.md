@@ -1,5 +1,5 @@
-## Iteration 1
-### Goal
+# Iteration 1
+## Goal
 * Project inception.
 * A usable activities list with a count of joined persons.
 ## Milestone
