@@ -67,10 +67,10 @@ The development will use an iterative and incremental process. Each iteration ha
 |     1     | Activities can be created and shown with the number of joined users. |
 |           | Project Inception is complete. |
 |     2     | Activities should show its own specific time and location. |
-|           | Users should be able to find, join, and leave activity. |
-|           | Users can create an activity.|
 |           | Users can authenticate using Google OAuth. |
+|           | Users should be able to find, join, and leave activity. |
 |           | Users are required to authenticate in order to create or join activities. |
+|           | Users can create an activity.|
 |           | Users can chat with other activity participants. |
 |     3     | Users should get a penalty if they don't show up on an activity. |
 |     4     | The application runs on platforms meeting the software requirements. |
