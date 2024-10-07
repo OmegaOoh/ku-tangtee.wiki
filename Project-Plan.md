@@ -50,12 +50,12 @@ The development will use an iterative and incremental process. Each iteration ha
 |           | Identify coding guidelines. |
 |           | Implement activity hosting. |
 |           | Create an interface for visitors to find the activity. |
-|     2     | Create an interface for visitors to create the activity. |
-|     3     | Create an interface for users to chat with other activity participants. |
-|           | Implement the real-time chat system. |
-
-|     5     | Implement the penalty system. |
-|     6     | Ensure the application is runnable on different operating systems.|
+|     2     | User activity creation. |
+|           | Google OAuth Authentication System. |
+|           | Create an interface for users to chat with other activity participants. |
+|           | Real-time chat for each activity. |
+|     3     | Implement the penalty system. |
+|     4     | Ensure the application is runnable on different operating systems.|
 |           | Create and test installation instructions.|
 |           | Review, document, and cleanup all code.|
 
@@ -67,14 +67,13 @@ The development will use an iterative and incremental process. Each iteration ha
 |     1     | Activities can be created and shown with the number of joined users. |
 |           | Project Inception is complete. |
 |     2     | Activities should show its own specific time and location. |
-|           | The visitors should be able to find, join, and leave activity. |
-|     3     | The application has a chat interface. |
-|           | The chat feature should work without an authentication system. |
-|     4     | Users should be able to log in. |
+|           | Users should be able to find, join, and leave activity. |
+|           | Users can create an activity.|
+|           | Users can authenticate using Google OAuth. |
 |           | Users are required to authenticate in order to create or join activities. |
-|     5     | Users should get a penalty if they don't show up on an activity. |
-|           | Users can chat with each other. |
-|     6     | The application runs on platforms meeting the software requirements. |
+|           | Users can chat with other activity participants. |
+|     3     | Users should get a penalty if they don't show up on an activity. |
+|     4     | The application runs on platforms meeting the software requirements. |
 
 
 ## Code quality maintenance
