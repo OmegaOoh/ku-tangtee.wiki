@@ -2,7 +2,7 @@
 
 ## Goal
 1. User authentication using Google OAuth
-2. Implement Realtime Chat
+2. Implement Realtime Chat (Delayed to Iteration 3)
 3. The user can create an activity
 4. The user can join the activity only once
 5. The user can edit an activity detail.
@@ -14,13 +14,13 @@
 4. The user can edit an activity detail.
 
 ## Features
-1. Real-time chat for each activity.
+1. Real-time chat for each activity. (Delayed to Iteration 3)
 2. User activity creation.
 3. Google OAuth Authentication System.
 3. User activity modification.
 
 ## Acceptance Criteria
 1. The user can create an activity using web GUI.
-2. The user can chat with other activity participants.
+2. The user can chat with other activity participants. (Delayed to Iteration 3)
 3. The user can be authenticated using Google OAuth.
 4. The user can edit an activity detail.
