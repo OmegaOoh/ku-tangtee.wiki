@@ -1,4 +1,7 @@
 # KU Tangtee domain diagram
 
 ## Iteration 1 domain diagram
-![initial domain diagram](./pic/domain_model/init_domain_model)
+<img width="376" alt="Screenshot 2567-10-03 at 15 01 27" src="https://github.com/user-attachments/assets/50fdd5c2-7141-4924-9629-bfcea610916c">
+
+## Iteration 2 domain diagram
+![Screenshot 2567-10-10 at 17 44 41](https://github.com/user-attachments/assets/adf63368-39fc-4b5b-963c-b6d58f95a184)
