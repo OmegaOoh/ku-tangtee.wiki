@@ -23,6 +23,6 @@
 1. The user can create an activity using web GUI.
 2. The user can chat with other activity participants. (Delayed to later iteration)
 3. The user can be authenticated using Google OAuth.
-4. The user can edit an activity detail.\
+4. The user can edit an activity detail.
 
 ### [[Iteration 2 Retrospective]]
