@@ -25,4 +25,4 @@
 3. The user can be authenticated using Google OAuth.
 4. The user can edit an activity detail.\
 
-## [[Iteration 2 Retrospective]]
+### [[Iteration 2 Retrospective]]
