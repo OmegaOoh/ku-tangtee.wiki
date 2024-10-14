@@ -2,7 +2,7 @@
 
 Author: Teerapat Trepopsakulsin
 
-Revised: 7 Oct 2024
+Revised: 14 Oct 2024
 
 
 
@@ -51,11 +51,14 @@ The development will use an iterative and incremental process. Each iteration ha
 |           | Implement activity hosting. |
 |           | Create an interface for visitors to find the activity. |
 |     2     | User activity creation. |
+|           | User activity modification. |
 |           | Google OAuth Authentication System. |
-|           | Create an interface for users to chat with other activity participants. |
+|     3     | Backend uses REST Framework.|
+|           | Show profile pictures of users.|
+|     4     | Create an interface for users to chat with other activity participants. |
 |           | Real-time chat for each activity. |
-|     3     | Implement the penalty system. |
-|     4     | Ensure the application is runnable on different operating systems.|
+|     5     | Implement the penalty system. |
+|     6     | Ensure the application is runnable on different operating systems.|
 |           | Create and test installation instructions.|
 |           | Review, document, and cleanup all code.|
 
@@ -68,12 +71,16 @@ The development will use an iterative and incremental process. Each iteration ha
 |           | Project Inception is complete. |
 |     2     | Activities should show its own specific time and location. |
 |           | Users can authenticate using Google OAuth. |
-|           | Users should be able to find, join, and leave activity. |
 |           | Users are required to authenticate in order to create or join activities. |
 |           | Users can create an activity.|
-|           | Users can chat with other activity participants. |
-|     3     | Users should get a penalty if they don't show up on an activity. |
-|     4     | The application runs on platforms meeting the software requirements. |
+|           | Users can edit an activity's details.|
+|     3     | Backend implemented the chat system.|
+|           | Show the name and profile picture of activity participants.|
+|           | The activity has a dedicated host.|
+|     4     | Users can chat with other activity participants. |
+|           | Users should be able to find, join, and leave activity. |
+|     5     | Users should get a penalty if they don't show up on an activity. |
+|     6     | The application runs on platforms meeting the software requirements. |
 
 
 ## Code quality maintenance
