@@ -4,9 +4,6 @@
 1. All feature in the iteration plan is done
 2. Timely Progress
 
-### What went wrong
-1. One member has few contributions.
-
 ### What could be improved
 1. Work distributions.
 2. Task time estimation.
