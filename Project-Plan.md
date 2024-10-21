@@ -2,7 +2,7 @@
 
 Author: Teerapat Trepopsakulsin
 
-Revised: 14 Oct 2024
+Revised: 21 Oct 2024
 
 
 
@@ -55,8 +55,8 @@ The development will use an iterative and incremental process. Each iteration ha
 |           | Google OAuth Authentication System. |
 |     3     | Backend uses REST Framework.|
 |           | Show profile pictures of users.|
-|     4     | Create an interface for users to chat with other activity participants. |
-|           | Real-time chat for each activity. |
+|     4     | Realtime Chat. |
+|           | The user can leave the activity. |
 |     5     | Implement the penalty system. |
 |     6     | Ensure the application is runnable on different operating systems.|
 |           | Create and test installation instructions.|
@@ -77,7 +77,7 @@ The development will use an iterative and incremental process. Each iteration ha
 |     3     | Backend implemented the chat system.|
 |           | Show the name and profile picture of activity participants.|
 |           | The activity has a dedicated host.|
-|     4     | Users can chat with other activity participants. |
+|     4     | Realtime Chat is fully implemented. |
 |           | Users should be able to find, join, and leave activity. |
 |     5     | Users should get a penalty if they don't show up on an activity. |
 |     6     | The application runs on platforms meeting the software requirements. |
