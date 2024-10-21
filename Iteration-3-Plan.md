@@ -23,5 +23,5 @@
 4. The activity participants' user profiles are shown on the activities detail page.
 5. Activity editing is restricted to its host.
 
-[[Iteration 3 Retrospective]]
+##[[Iteration 3 Retrospective]]
 
