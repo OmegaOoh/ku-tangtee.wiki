@@ -160,7 +160,7 @@ def find_summation( data : List[float] )->float:
 
 ``` python
 def calculate_rectangle_area( length : float, width : float )-->float:
-    """ A function that uses to calculate rectangle area.
+    """A function that uses to calculate rectangle area.
 
     :param name: length of your rectangle area
     :param width: width of your rectangle area
