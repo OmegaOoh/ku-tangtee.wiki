@@ -119,9 +119,9 @@ Naming convention is different from Javascript.
 my_variable : str = "Hello World!" # Prefer lowercases and underscores for functions and variables
 
 class MyClass : # Prefer using PascalCase for class names
-    """ Class for showing naming convention only """
+    """Class for showing naming convention only """
     def __init__( self, name : str )-->None:
-        """ Receiving name into this object
+        """Receiving name into this object
 
         :param name: name of anything
         :return: not return anything
