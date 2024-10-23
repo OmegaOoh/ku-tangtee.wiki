@@ -22,12 +22,14 @@
   - detail ...
 
 ### Checklist
+_A self-assessment section to ensure that all necessary steps have been completed before submission._
 - [ ] I have performed a self-review of my code.
 - [ ] I have added tests to cover my changes.
 - [ ] I have updated the documentation, if applicable.
 - [ ] My code follows the Coding Guidelines.
 
 ### Type of Change
+_Categorizing the nature of the changes helps reviewers understand the scope quickly._
 - [ ] Bug fix
 - [ ] New feature
 - [ ] Documentation update
@@ -42,31 +44,33 @@
   - Include any other context or information relevant to the PR.
   - e.g. only works for backend
 ```
-### 2. Review request
-Tag specific team members if you want particular people to review. If anyone can review it, consider requesting no one or everyone.
 
-### 3. Notify changes
-If you have made changes in the PR, make sure to:
-  - Write a brief comment on the changes
-  - Edit the first comment (that uses PR template) if the changes affect anything
+### 2. Review Request
+  - Targeted Review: If you want the particular team members to review, tag them for a review.
+  - Open Review: If the changes are broad or general, consider requesting no one or everyone.
+### 3. Notify Changes
+  - Comment: When making updates to the pull request, provide a concise comment that outlines the changes.
+  - Template Update: Edit the initial comment if the modifications significantly impact the original pull request template.
 
 ## Review Guidelines
-### 1. Review request
-If you have a request or the PR still has a spot for a reviewer, then review it. Otherwise, if you want to review the PR, consider contacting the PR author, maybe there is a reason for requesting other team members.
+### 1. Review Request
+  - Prioritize Active Requests: If the PR specifically requests for your review or has an open spot, please take a look.
+  - Respect Existing Assignments: Avoid reviewing a PR if another reviewer is already assigned unless explicitly requested.
+  - Contact the Author: If you're interested in reviewing a PR that doesn't need a reviewer, you can contact the author.
 ### 2. What to review
- - Pull Request
-    + Make sense
-    + Correct
-    + Not conflict with requirements
-    + All changes are acceptable
- - Functionality
-    + The functional acceptance criteria are correct
-    + The code passes functional acceptance criteria as stated in the PR
- - Code Quality (Check for all changes that you have enough knowledge to review)
-    + Readability: Ensure that the code is easy to read and understand. Check for clear naming conventions and logical structure.
-    + Style Consistency: Verify adherence to the project's coding standards and style guides.
-    + Efficiency: Look for opportunities to optimize the code for performance without sacrificing readability.
-### 3. Change request
-if found something to improve or change (i.e. you not allow it to merge), the change request
+  - Pull Request
+    - Ensure PR and the code are accurate and aligned with project requirements.
+    - Ensure all PR changes are acceptable
+  - Functionality
+    - Verify that the changes meet the specified functional acceptance criteria.
+  - Code Quality
+    - Clarity: Ensure that the code is easy to read and understand. Check for clear naming conventions and logical structure.
+    - Consistency: Check adherence to [[Coding Guidelines]].
+    - Efficiency: Look for opportunities to optimize the code for performance without sacrificing readability.
+### 3. Change Requests
+  - Suggest Changes: Suggest changes when something unexpected occurs.
+  - Provide Feedback: If you want to suggest changes, offer clear explanations and alternative approaches.
+  - Prioritise Issues: Focus on addressing issues that impact correctness, security, or maintainability.
 ### 4. Comments
-if have question, but not necessary have to change the code
+  - Ask questions: If you don't understand something, ask the author to explain it.
+  - Give suggestions: Offer ideas for improving the code, but make change requests if the changes are required.
