@@ -44,7 +44,36 @@ _Categorizing the nature of the changes helps reviewers understand the scope qui
   - Include any other context or information relevant to the PR.
   - e.g. only works for backend
 ```
+Example:
+```
+## Title: Backend function for searching the activity
 
+### Description
+- Keyword search function in ActivityIndex
+  - Overwrite get_queryset in ActivityIndex, so that the page only shows activities that match the keyword.
+
+### Functional Acceptance Criteria
+- Search by keyword (ActivityIndex)
+  - Can now use query parameter keyword to filter activities name (i.e. http://localhost:8000/activities/?keyword=value with value for filter)
+
+### Checklist
+- [x] I have performed a self-review of my code.
+- [x] I have added tests to cover my changes.
+- [x] I have updated the documentation, if applicable.
+- [x] My code follows the Coding Guidelines.
+
+### Type of Change
+- [ ] Bug fix
+- [x] New feature
+- [ ] Documentation update
+- [ ] Other (please specify)
+
+### Additional Information
+- Does this PR introduce a breaking change? No
+  
+- Other information:
+  - Only works for the backend.
+```
 ### 2. Review Request
   - Targeted Review: If you want the particular team members to review, tag them for a review.
   - Open Review: If the changes are broad or general, consider requesting no one or everyone.
