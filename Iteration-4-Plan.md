@@ -20,3 +20,4 @@
 1. Well-organized REST framework implementation.
 2. The user can search for an activity to join.
 
+##[[Iteration 4 Retrospective]]
