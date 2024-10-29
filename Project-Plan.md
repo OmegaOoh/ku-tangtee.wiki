@@ -2,7 +2,7 @@
 
 Author: Teerapat Trepopsakulsin
 
-Revised: 21 Oct 2024
+Revised: 29 Oct 2024
 
 
 
@@ -79,6 +79,8 @@ The development will use an iterative and incremental process. Each iteration ha
 |           | The activity has a dedicated host.|
 |     4     | Realtime Chat is fully implemented. |
 |           | Users should be able to find, join, and leave activity. |
+|     5     | Users should get a penalty if they don't show up on an activity. |
+|     5     | Users should get a penalty if they don't show up on an activity. |
 |     5     | Users should get a penalty if they don't show up on an activity. |
 |     6     | The application runs on platforms meeting the software requirements. |
 
