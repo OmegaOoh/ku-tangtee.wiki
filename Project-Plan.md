@@ -57,8 +57,12 @@ The development will use an iterative and incremental process. Each iteration ha
 |           | Show profile pictures of users.|
 |     4     | Realtime Chat. |
 |           | The user can leave the activity. |
-|     5     | Implement the penalty system. |
-|     6     | Ensure the application is runnable on different operating systems.|
+|     5     | Check in system. |
+|           | Profile creation and profile page. |
+|           | View outdated activity. |
+|           | Images in chat and detail page. |
+|     6     | Implement the reputation system. |
+|     7     | Ensure the application is runnable on different operating systems.|
 |           | Create and test installation instructions.|
 |           | Review, document, and cleanup all code.|
 
@@ -79,10 +83,11 @@ The development will use an iterative and incremental process. Each iteration ha
 |           | The activity has a dedicated host.|
 |     4     | Realtime Chat is fully implemented. |
 |           | Users should be able to find, join, and leave activity. |
-|     5     | Users should get a penalty if they don't show up on an activity. |
-|     5     | Users should get a penalty if they don't show up on an activity. |
-|     5     | Users should get a penalty if they don't show up on an activity. |
-|     6     | The application runs on platforms meeting the software requirements. |
+|     5     | Check-in system is implemented. |
+|           | Backend implement profile creation. |
+|           | Image shows in detail and chat. |
+|     6     | Users should get a penalty if they don't show up on an activity. |
+|     7     | The application runs on platforms meeting the software requirements. |
 
 
 ## Code quality maintenance
