@@ -24,6 +24,6 @@
 2. Reputation system is fully implemented.
 3. The owner/Host can kick the participant from the activity.
 4. Spam was prevented in chat.
-5. Organizer group have a backend end implemented ( Add members, remove members, create activity(as organization) ).
+5. Organizer group have a backend implemented ( Add members, remove members, create activity(as organization) ).
 
 
