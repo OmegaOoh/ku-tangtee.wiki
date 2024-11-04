@@ -6,11 +6,11 @@
 3. Multiple Host for activity
 4. Kick Participants from activity
 5. Message spam prevention
-6. Organization Group Backend
+6. Organizer Group Backend
 
 ## Milestones
 1. Users should get a penalty if they don't show up on an activity.
-2. Activity have multiple host
+2. Activity has multiple host
 
 ## Features
 1. Check in via QR Code.
@@ -20,10 +20,10 @@
 5. Message spam prevention.
 
 ## Acceptance Criteria
-1. Activity owner can add co-host.
+1. The activity owner can add a co-host.
 2. Reputation system is fully implemented.
 3. The owner/Host can kick the participant from the activity.
-4. Spam got prevented in chat.
-5. Organization have backend end implemented ( Add members, remove members, create activity(as organization) ).
+4. Spam was prevented in chat.
+5. Organizer group have a backend end implemented ( Add members, remove members, create activity(as organization) ).
 
 
