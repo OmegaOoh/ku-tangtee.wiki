@@ -26,4 +26,6 @@
 4. Spam was prevented in chat.
 5. Organizer group have a backend implemented ( Add members, remove members, create activity(as organization) ).
 
+## [[Iteration 6 Retrospective]]
+
 
