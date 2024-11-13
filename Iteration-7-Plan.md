@@ -5,7 +5,7 @@
 2. Separated Recent Join activity and Hosted activity
 3. Add CI for javascript
 4. Pagination for Activity Index (Page), Activity Participant (Page), and Chat (Scroll)
-5. Revise [[Requiments]]
+5. Revise [[Requirements]]
 6. Revise Installation.md and README.md
 
 ## Milestones
