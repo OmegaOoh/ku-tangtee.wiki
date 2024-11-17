@@ -2,7 +2,7 @@
 
 Author: Teerapat Trepopsakulsin
 
-Revised: 29 Oct 2024
+Revised: 17 Nov 2024
 
 
 
@@ -66,6 +66,9 @@ The development will use an iterative and incremental process. Each iteration ha
 |           | Multiple hosts. |
 |           | Activity participant kick. |
 |           | Message spam prevention. |
+|     7     | Activity Location in detail.|
+|           | Pagination for Activity Index, Participant, Chat.|
+|           | Separate recently joined and hosted activities.|
 |     8     | Ensure the application is runnable on different operating systems.|
 |           | Create and test installation instructions.|
 |           | Review, document, and cleanup all code.|
@@ -92,6 +95,8 @@ The development will use an iterative and incremental process. Each iteration ha
 |           | Image shows in detail and chat. |
 |     6     | Users should get a penalty if they don't show up on an activity. |
 |           | Activity has multiple hosts.|
+|     7     | Activity Location in detail. |
+|           | Pagination for Activity Index, Participant, Chat.|
 |     8     | The application runs on platforms meeting the software requirements. |
 
 
