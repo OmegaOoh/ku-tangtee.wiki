@@ -26,4 +26,4 @@
 6. Activity Participant has a pagination
 7. Chat doesn't load all previous chats at once
 
-## [[Iteration 7 Retrospective]] (TBA)
+## [[Iteration 7 Retrospective]]
