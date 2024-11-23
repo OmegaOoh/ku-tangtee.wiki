@@ -2,7 +2,7 @@
 
 Author: Teerapat Trepopsakulsin
 
-Revised: 17 Nov 2024
+Revised: 23 Nov 2024
 
 
 
@@ -98,6 +98,7 @@ The development will use an iterative and incremental process. Each iteration ha
 |     7     | Activity Location in detail. |
 |           | Pagination for Activity Index, Participant, Chat.|
 |     8     | The application runs on platforms meeting the software requirements. |
+|           | The application is deployed and accessible from the internet. |
 
 
 ## Code quality maintenance
