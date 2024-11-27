@@ -15,4 +15,4 @@
 2. API endpoint is easy to understand
 3. Import modules and libraries are in sorted order
 
-## [[Iteration 8 Retrospective]] (TBA)
+## [[Iteration 8 Retrospective]]
