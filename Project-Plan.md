@@ -2,7 +2,7 @@
 
 Author: Teerapat Trepopsakulsin
 
-Revised: 23 Nov 2024
+Revised: 29 Nov 2024
 
 
 
@@ -27,7 +27,7 @@ The development will use an iterative and incremental process. Each iteration ha
 - A Github *Task Board* for this iteration is created to track work in this iteration.
 - *Github Flow* is used to manage code.
 - Defects and other issues are recorded in a Github *Issue Tracker*.
-- Weekly meeting every Monday and Wednesday afternoon via Discord group chat or actual meetup.
+- Weekly meeting every Monday afternoon via Discord group chat or actual meetup.
 
 ## Technology and Tools
 
