@@ -33,7 +33,7 @@ The development will use an iterative and incremental process. Each iteration ha
 
 - The application is written in Python using the Django web framework.
 - The application uses Vue.js as a front-end framework.
-- The application uses PostgreSQL as the database.
+- The application uses ~~MySQL~~ PostgreSQL as the database.
 - Github Wiki for project documents (Information hub).
 - Github Project for backlog, task planning, and iteration task boards.
 - PyCharm and Visual Studio Code IDE for coding and running tests.
