@@ -1,8 +1,8 @@
 # KU TangTee Vision and Scope
 
-Author: Pasu Sangiemsin, Sirapob Phasut, Thanawas Sirilertsathit
+Author: Pasu Sangiemsin, Sirapob Phasut, Thanawas Sirilertsathit, Teerapat Trepopsakulsin
 
-Revised: 18 Sep 2024
+Revised: 30 Nov 2024
 
 	 
 
@@ -10,12 +10,6 @@ Revised: 18 Sep 2024
 ## Background
 
 KU is a large community with many individuals who may want to group or team up to participate in or organize activities. Our application provides a way for KU students to discover activities to join and advertise new activities that others may join.
-
-Existing well-known solutions to this are:
-
-Facebook provides a way to connect to people but it is hard to appoint and filter only KU students to be able to participate in the activity.
-
-Meetup is a mobile application that provides a platform for finding an upcoming event around a user's location. Users can also conduct an event themselves, but anyone can use and conduct an event on Meetup, not just KU members.
 
 
 ## Stakeholders and Their Interests
@@ -64,44 +58,41 @@ Our product provides a web interface to create and join activities and allow eve
 
 There are other free and pain web-based applications for gathering people for events or activities. Two such products are:
 
-* Facebook - An easy way to communicate with other people but there is no way to gather only people inside the university.
-* Meetup - A mobile application for gathering people for upcoming events, but there is no way to conduct the event, and it is restricted to only KU students.
+* Facebook - An easy way to connect and communicate with others, but appointing and filtering only people inside Kasetsart University to be able to participate in the activity is difficult.
+* Meetup - A mobile application that provides a platform for finding an upcoming event around a user's location. Users can also conduct an event themselves, but anyone can use and conduct an event on Meetup, not just KU members.
 
 
 ## Main Features
 
-* Create an Account with KU All-login OAuth (Tentative)
-    * If KU All login can't be used Google OAuth Instead
-* User Profile Creation 
-    * Display Name (Self-register)
-    * KU Generation (From KU DB if possible)
-    * Faculty (From KU DB if possible)
-    * Department (From KU DB if possible)
-    * Major (From KU DB if possible)
-    * Case Google OAuth: self-register
-* Search for activities that they're able to join
-* Filter the activities for a specific type
-* Sort the activities
+* Create an Account with Google OAuth.
+* User Profile Creation
+    * Display Name 
+    * KU Generation (Self-register)
+    * Faculty (Self-register)
+    * Major (Self-register)
+* Search for activities that they're able to join.
+* Filter the activities for a specific name or date.
+* Sort the activities by the start of the activity period.
 * Create an Activity
     * Date/Period that event takes place
+    * Date before the registration ends
     * Description
-    * Schedule
-    * People Limit (Optional)
-    * Type (Preset)
-    * Accessibility (Public or Private)
-        * Can be limited to specifics KU generation, Faculty, Department, or Major
-* Users are able to join activities group
-* When a user joins an activity, the user will be added to the group chat automatically.
-* Users can leave the activities
-* Group chat for activity participants
-* Group chat supports image upload
-* Users can create a group for mass invites/ chat
-    * Each group has a specific chat only for group members
+    * Location
+    * People Limit
+* Activity creator (activity owner) is able to grant or remove host access to participants.
+* Activity hosts have access to edit activity details and kick participants.
+* Users are able to join available activities.
+* When a user joins an activity, the user will be added to the group chat for activity participants automatically.
+    * Group chat supports image upload.
+* Users can leave the activities.
+* Check-in system
+    * During the activity period, the hosts can allow check-in for participants to check in to the activity.
 * Reputation system
-    * Each user has tracked values that won’t be reset in any circumstances
-        * The value called “Bid” will be increased when the activity creator flags that this user doesn’t show up.
-    * If user “Bid” reaches 10, users will automatically be removed from every upcoming activity and they're able to join only 1 activity at a time and this penalty will be affected for a specific number of activities joined.
-    * If a user doesn’t show up for an activity while they’re on the penalty, the number of activities that need to join will be reset.
+    * Each user has tracked reputation points that cannot be reset.
+        * The participants' reputation points will be increased when they check in to the activity before it ends and decreased when they don't.
+        * The hosts' reputation points will be decreased when there is no participant checked in.
+    * The number of concurrent activities each user can join depends on their reputation level.
+    * The hosts can specify the minimum reputation level required for the users to join the activity.
 
 
 ## Optional Features For Staged Release
