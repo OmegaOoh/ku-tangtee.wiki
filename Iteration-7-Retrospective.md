@@ -4,8 +4,4 @@
 1. Most of the tasks were completed without any problems
 
 ### What could be improved
-1. API and task specifications were vague
-2. Ongoing issues still presence
-
-### Commit to improving the next sprint
-1. Explicitly defines some specification of task/API
+1. Ongoing issues still presence
