@@ -12,7 +12,7 @@
 * [[Coding Guidelines]]
 * [[Pull Request Guidelines]]
 * [[Technical Notes]]
-* (Presentation slide)[https://drive.google.com/drive/folders/1aD0ZbffDGPN2fATZozzvZVG-zmzLvyx1?usp=share_link]
+* [Presentation slide](https://drive.google.com/drive/folders/1aD0ZbffDGPN2fATZozzvZVG-zmzLvyx1?usp=share_link)
 
 ## Iteration Plans
 * [[Iteration 1 Plan]]
