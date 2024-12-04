@@ -12,6 +12,7 @@
 * [[Coding Guidelines]]
 * [[Pull Request Guidelines]]
 * [[Technical Notes]]
+* [[Presentation slide]]
 
 ## Iteration Plans
 * [[Iteration 1 Plan]]
